@@ -50,8 +50,6 @@ The following screenshots demonstrate the application's graphical interface, det
 
 ## Project Structure
 
-## Project Structure
-
 ```text
 keylogger-detection-system/
 │
