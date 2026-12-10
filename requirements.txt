@@ -1,7 +1,9 @@
-pandas
-numpy
-scikit-learn
-matplotlib
-seaborn
-joblib
-psutil
+
+pandas>=2.0,<4.0
+numpy>=1.24,<3.0
+scikit-learn>=1.3,<2.0
+matplotlib>=3.7
+seaborn>=0.12
+joblib>=1.3
+psutil>=5.9
+customtkinter>=5.2
