@@ -50,6 +50,8 @@ The following screenshots demonstrate the application's graphical interface, det
 
 ## Project Structure
 
+## Project Structure
+
 ```text
 keylogger-detection-system/
 │
@@ -60,21 +62,43 @@ keylogger-detection-system/
 │       ├── agent-detection.jpg
 │       └── csv-scan.jpg
 │
-├── models/
-│   ├── keylogger_detector_merged_model.pkl
-│   └── keylogger_detector_model.pkl
-│
-├── gui_app.py
-├── predict.py
-├── predictor.py
-├── requirements.txt
 ├── .gitignore
 ├── LICENSE
-└── README.md
+├── README.md
+├── requirements.txt
+│
+├── app.py
+├── gui_app.py
+├── agent_runner.py
+├── behavioral_monitor.py
+├── check_signals.py
+├── detection_engine.py
+├── feature_builder.py
+├── load_dataset.py
+├── log_viewer.py
+├── merge_datasets.py
+├── monitor.py
+├── predict.py
+├── predictor.py
+├── preprocess.py
+├── process_profiler.py
+├── save_model.py
+├── whitelist_manager.py
+│
+├── train_merged_model.py
+├── train_model.py
+│
+├── test.py
+├── test_behavior_cpu.py
+├── test_gui.py
+├── test_keyhook.py
+│
+├── alerts.txt
+├── stop.flag
+└── whitelist.json
 ```
 
-*Note: This is a simplified overview of the main project files.*
-
+*Note: Trained model files and other generated files are not shown here because they are not in the repository's current root listing.*
 ## Installation
 
 ### 1. Clone the Repository
